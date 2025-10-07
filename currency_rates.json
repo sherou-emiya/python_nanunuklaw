@@ -1,0 +1,76 @@
+{
+    "currencies": [
+        {
+            "code": "USD",
+            "name": "United States Dollar",
+            "symbol": "$",
+            "conversions": {
+                "PHP": 58.01,
+                "SGD": 1.35,
+                "JPY": 110.0,
+                "EUR": 0.85,
+                "NZD": 1.5
+            }
+        },
+        {
+            "code": "PHP",
+            "name": "Philippine Peso",
+            "symbol": "₱",
+            "conversions": {
+                "USD": 0.017,
+                "SGD": 0.023,
+                "JPY": 1.9,
+                "EUR": 0.014,
+                "NZD": 0.026
+            }
+        },
+        {
+            "code": "SGD",
+            "name": "Singapore Dollar",
+            "symbol": "S$",
+            "conversions": {
+                "USD": 0.74,
+                "PHP": 43.02,
+                "JPY": 81.0,
+                "EUR": 0.63,
+                "NZD": 1.11
+            }
+        },
+        {
+            "code": "JPY",
+            "name": "Japanese Yen",
+            "symbol": "¥",
+            "conversions": {
+                "USD": 0.0091,
+                "PHP": 0.53,
+                "SGD": 0.012,
+                "EUR": 0.0057,
+                "NZD": 0.013
+            }
+        },
+        {
+            "code": "EUR",
+            "name": "Euro",
+            "symbol": "€",
+            "conversions": {
+                "USD": 1.18,
+                "PHP": 71.43,
+                "SGD": 1.59,
+                "JPY": 175.44,
+                "NZD": 1.75
+            }
+        },
+        {
+            "code": "NZD",
+            "name": "New Zealand Dollar",
+            "symbol": "NZ$",
+            "conversions": {
+                "USD": 0.67,
+                "PHP": 38.46,
+                "SGD": 0.9,
+                "JPY": 113.0,
+                "EUR": 0.57
+            }
+        }
+    ]
+}
